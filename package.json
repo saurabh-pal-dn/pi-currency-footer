@@ -1,0 +1,30 @@
+{
+  "name": "pi-currency-footer",
+  "version": "1.0.0",
+  "description": "Pi extension — display AI cost in INR or any currency with live exchange rates",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "pi-coding-agent",
+    "currency",
+    "forex",
+    "exchange-rates",
+    "inr",
+    "cost"
+  ],
+  "author": "Saurabh Pal",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "files": [
+    "extensions/",
+    "README.md"
+  ]
+}
